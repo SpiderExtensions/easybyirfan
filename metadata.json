@@ -1,0 +1,6 @@
+{
+  "name": "Easy Enterprise",
+  "description": "Your Complete Document & Photo Studio — Edit PDFs, process documents, enhance photos, create passport pictures, extract text, and print files locally in your browser.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
